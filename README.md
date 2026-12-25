@@ -2,7 +2,7 @@
 
 Welcome to my Digital Literacy & AI Portfolio! This project showcases my learning journey, the digital skills I have developed, and how I use AI tools to improve my knowledge and productivity.
 
-## 👨‍🎓 About Me
+## About Me
 
 I am a CADT university student who is interested in technology, artificial intelligence, and digital skills. Through this project, I aim to develop my digital literacy and learn how to use modern tools effectively and responsibly. I'm currently majoring in Computer Science specializing in Data Science and Artificial intellegence.
 
