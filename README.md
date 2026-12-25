@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hellow there 👋
 
 <!--
 **rak019/rak019** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
